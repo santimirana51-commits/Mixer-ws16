@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    font-family: var(--font-sans);
+    background-color: #101215;
+    color: #e6e9ee;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  button,
+  select,
+  input {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar for console strip overflow on smaller screens */
+.mixer-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.mixer-scroll::-webkit-scrollbar-track {
+  background: #14161a;
+}
+
+.mixer-scroll::-webkit-scrollbar-thumb {
+  background: #2f343d;
+  border-radius: 4px;
+}
+
+.mixer-scroll::-webkit-scrollbar-thumb:hover {
+  background: #434a57;
+}

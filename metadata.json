@@ -1,0 +1,6 @@
+{
+  "name": "Konsol JUCE",
+  "description": "Mixer digital gaya jendela desktop JUCE dengan 8 kanal audio, EQ 3-band interaktif, kompresor, reverb/delay, meter VU real-time, generator ritme bawaan, serta ekspor kode C++ JUCE untuk Windows.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
